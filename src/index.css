@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Clicker+Script&family=Pacifico&family=Poppins:wght@200;300;400;500;600&family=Satisfy&family=Titillium+Web&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Varela+Round&display=swap");
+
+@import "tailwindcss";
+*{
+    font-family: 'noto sans', sans-serif;
+}
+
+.scrollbar {
+  overflow-y: scroll; /* allows scrolling */
+  scrollbar-width: none; /* Firefox */
+}
+ 
+.scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+/* Optimized fade-in animation for courses */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* GPU acceleration for better performance */
+.will-change-transform {
+  will-change: transform;
+}
+
+.will-change-opacity {
+  will-change: opacity;
+}
+
+/* Image optimization */
+img {
+  content-visibility: auto;
+}
+
+/* Reduce layout shift */
+@layer utilities {
+  .content-visibility-auto {
+    content-visibility: auto;
+  }
+}
